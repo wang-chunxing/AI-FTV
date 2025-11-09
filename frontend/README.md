@@ -1,0 +1,1 @@
+Frontend lives here after refactor. See project root README.md for details.

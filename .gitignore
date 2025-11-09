@@ -1,0 +1,181 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Python virtual envs and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment files (do not commit secrets)
+.env
+.env.local
+.env.docker
+.env.production
+.env.development
+.env.staging
+.env.testing
+.env.backup
+*.env
+
+# Sensitive configuration files
+config/secrets.json
+config/private.key
+config/*.pem
+config/*.key
+config/*.p12
+config/*.pfx
+
+# API keys and tokens (any files containing secrets)
+*key*
+*secret*
+*token*
+*credential*
+*password*
+*private*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg/
+
+# Runtime data
+output/
+uploads/
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Log files and runtime data
+logs/
+*.log
+*.log.*
+ai_ftv.log
+
+# Cache directories
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output/
+htmlcov/
+
+# Test artifacts
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.hypothesis/
+
+# IDE and editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.default
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.bak
+*.backup
+*.orig
+*.rej
+*.tmp
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.war
+*.ear
+*.sar
+*.class
+
+# Profiling files
+*.prof
+
+# Docker
+.dockerignore
+
+# Documentation build
+docs/_build/
+
+# Custom
+.vscode/settings.json
+*.code-workspace
+.envrc
+.trae
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
